@@ -1,6 +1,10 @@
 ## Topics
 ### Data Structure and Algorithms
 * [DS Notes](https://github.com/sulabh84/ds/wiki)
+### System Design
+* [HLD-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/HLD-Basics-%7C-Expertifie)
+* [Low-Level-Design-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/Low-Level-Design-Basics-%7C-Expertifie)
+* [Different System Design Notes](https://github.com/sulabh84/SystemDesign/wiki)
 ### Java
 * Core java 8/11/17/18
 * Spring 5
