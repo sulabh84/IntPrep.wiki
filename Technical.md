@@ -10,6 +10,8 @@
 #### 
 #### UI
 ### Angular
+* [pluralsightAngularFundamental](https://github.com/sulabh84/pluralsightAngularFundamental)
+* [Angular2StartingPluralsight](https://github.com/sulabh84/Angular2StartingPluralsight)
 ### React
 ### Messaging
 * [Kafka Notes](https://github.com/sulabh84/kafka/wiki/Kafka-Notes)
@@ -20,3 +22,4 @@
 * [Azure Notes](https://github.com/sulabh84/AzureClass/wiki)
 ### BigData
 * [BigData Udemy Notes](https://github.com/sulabh84/BigData/wiki/Big-Data-Notes-(Udemy))
+* [spark](https://github.com/sulabh84/spark)
