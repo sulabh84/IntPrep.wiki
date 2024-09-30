@@ -1,4 +1,6 @@
 ## Topics
+### Data Structure and Algorithms
+* [DS Notes](https://github.com/sulabh84/ds/wiki)
 ### Java
 * Core java 8/11/17/18
 * Spring 5
@@ -9,7 +11,8 @@
 * Spring Data
 * Reactive
   - [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
-#### 
+### Scala
+* [Scala Programming Notes](https://github.com/sulabh84/BigData/wiki/Scala-Programming)
 ### UI
 * Angular
   - [pluralsightAngularFundamental](https://github.com/sulabh84/pluralsightAngularFundamental)
