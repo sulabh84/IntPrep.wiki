@@ -7,12 +7,14 @@
 #### Hibernate
 #### JPA
 #### Spring Data
+#### Reactive
+* [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
 #### 
-#### UI
-### Angular
+### UI
+#### Angular
 * [pluralsightAngularFundamental](https://github.com/sulabh84/pluralsightAngularFundamental)
 * [Angular2StartingPluralsight](https://github.com/sulabh84/Angular2StartingPluralsight)
-### React
+#### React
 ### Messaging
 * [Kafka Notes](https://github.com/sulabh84/kafka/wiki/Kafka-Notes)
 ### Database
