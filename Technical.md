@@ -1,20 +1,20 @@
 ## Topics
 ### Java
-#### Core java 8/11/17/18
-#### Spring 5
-#### Spring Boot 2/3
-* [SpringCloud Code Examples](https://github.com/sulabh84/springcloud)
-#### Hibernate
-#### JPA
-#### Spring Data
-#### Reactive
-* [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
+* Core java 8/11/17/18
+* Spring 5
+* Spring Boot 2/3
+  - [SpringCloud Code Examples](https://github.com/sulabh84/springcloud)
+* Hibernate
+* JPA
+* Spring Data
+* Reactive
+  - [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
 #### 
 ### UI
-#### Angular
-* [pluralsightAngularFundamental](https://github.com/sulabh84/pluralsightAngularFundamental)
-* [Angular2StartingPluralsight](https://github.com/sulabh84/Angular2StartingPluralsight)
-#### React
+* Angular
+  - [pluralsightAngularFundamental](https://github.com/sulabh84/pluralsightAngularFundamental)
+  - [Angular2StartingPluralsight](https://github.com/sulabh84/Angular2StartingPluralsight)
+* React
 ### Messaging
 * [Kafka Notes](https://github.com/sulabh84/kafka/wiki/Kafka-Notes)
 ### Database
