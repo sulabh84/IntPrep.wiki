@@ -1,6 +1,8 @@
 ## Topics
 ### Data Structure and Algorithms
 * [DS Notes](https://github.com/sulabh84/ds/wiki)
+* [DS-Cheat-Sheet](https://github.com/sulabh84/BigData/wiki/DS-Cheat-Sheet)
+* [DSA Direction](https://github.com/sulabh84/BigData/wiki/DSA)
 ### System Design
 * [HLD-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/HLD-Basics-%7C-Expertifie)
 * [Low-Level-Design-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/Low-Level-Design-Basics-%7C-Expertifie)
