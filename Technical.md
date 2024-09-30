@@ -3,6 +3,7 @@
 #### Core java 8/11/17/18
 #### Spring 5
 #### Spring Boot 2/3
+* [SpringCloud Code Examples](https://github.com/sulabh84/springcloud)
 #### Hibernate
 #### JPA
 #### Spring Data
@@ -16,3 +17,6 @@
 ### Caching
 * [Redis Notes](https://github.com/sulabh84/Redis/wiki/Redis-basics)
 ### Cloud
+* [Azure Notes](https://github.com/sulabh84/AzureClass/wiki)
+### BigData
+* [BigData Udemy Notes](https://github.com/sulabh84/BigData/wiki/Big-Data-Notes-(Udemy))
