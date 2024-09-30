@@ -10,6 +10,7 @@
 * [MicroServices-Architecture](https://github.com/sulabh84/SystemDesign/wiki/MicroServices-Architecture)
 * [Different System Design Notes](https://github.com/sulabh84/SystemDesign/wiki)
 * [Code Design-Patterns](https://github.com/sulabh84/BigData/wiki/Design-Patterns)
+* [SOLID-Design-Principles](https://github.com/sulabh84/BigData/wiki/SOLID-Design-Principles)
 ### Java
 * Core java 8/11/17/18
 * Spring 5
@@ -39,3 +40,4 @@
 * [spark](https://github.com/sulabh84/spark)
 ### Monitoring and Observablity
 * [Grafana & Promethues](https://github.com/sulabh84/BigData/wiki/Grafana)
+* [Prometheus](https://github.com/sulabh84/BigData/wiki/Prometheus)
