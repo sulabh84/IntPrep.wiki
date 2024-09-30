@@ -21,6 +21,8 @@
 * Spring Data
 * Reactive
   - [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
+### kotlin
+* [kotlin Udemy Notes](https://github.com/sulabh84/kotlin/wiki)
 ### Scala
 * [Scala Programming Notes](https://github.com/sulabh84/BigData/wiki/Scala-Programming)
 ### UI
