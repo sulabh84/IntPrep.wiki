@@ -11,8 +11,8 @@
 ### Angular
 ### React
 ### Messaging
-#### Kafka
-* https://github.com/sulabh84/kafka/wiki/Kafka-Notes
+* [Kafka](https://github.com/sulabh84/kafka/wiki/Kafka-Notes)
 ### Database
 ### Caching
+* [Redis](https://github.com/sulabh84/Redis/wiki/Redis-basics)
 ### Cloud
