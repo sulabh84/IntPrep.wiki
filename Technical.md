@@ -44,3 +44,5 @@
 ### Monitoring and Observablity
 * [Grafana & Promethues](https://github.com/sulabh84/BigData/wiki/Grafana)
 * [Prometheus](https://github.com/sulabh84/BigData/wiki/Prometheus)
+### Performance
+* [Scaling Spring Boot to 1 Million Requests Per Second](https://medium.com/illumination/scaling-spring-boot-to-1-million-requests-per-second-a-battle-tested-guide-5319705680b8)
