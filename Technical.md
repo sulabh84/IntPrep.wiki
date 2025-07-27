@@ -4,13 +4,15 @@
 * [DS-Cheat-Sheet](https://github.com/sulabh84/BigData/wiki/DS-Cheat-Sheet)
 * [DSA Direction](https://github.com/sulabh84/BigData/wiki/DSA)
 ### System Design
-* [HLD-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/HLD-Basics-%7C-Expertifie)
-* [Low-Level-Design-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/Low-Level-Design-Basics-%7C-Expertifie)
-* [Database-Design-Expertifie](https://github.com/sulabh84/SystemDesign/wiki/Database-Design-%7C-Expertifie)
-* [MicroServices-Architecture](https://github.com/sulabh84/SystemDesign/wiki/MicroServices-Architecture)
-* [Different System Design Notes](https://github.com/sulabh84/SystemDesign/wiki)
-* [Code Design-Patterns](https://github.com/sulabh84/BigData/wiki/Design-Patterns)
-* [SOLID-Design-Principles](https://github.com/sulabh84/BigData/wiki/SOLID-Design-Principles)
+* HLD
+  - [HLD-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/HLD-Basics-%7C-Expertifie)
+  - [Database-Design-Expertifie](https://github.com/sulabh84/SystemDesign/wiki/Database-Design-%7C-Expertifie)
+  - [MicroServices-Architecture](https://github.com/sulabh84/SystemDesign/wiki/MicroServices-Architecture)
+  - [Different System Design Notes](https://github.com/sulabh84/SystemDesign/wiki)
+* LLD
+  - [Low-Level-Design-Basics-Expertifie Notes](https://github.com/sulabh84/SystemDesign/wiki/Low-Level-Design-Basics-%7C-Expertifie)
+  - [Code Design-Patterns](https://github.com/sulabh84/BigData/wiki/Design-Patterns)
+  - [SOLID-Design-Principles](https://github.com/sulabh84/BigData/wiki/SOLID-Design-Principles)
 ### Java
 * Core java 8/11/17/18
 * Spring 5
