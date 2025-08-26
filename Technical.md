@@ -19,8 +19,8 @@
 * Spring 5
 * Spring Boot 2/3
   - [SpringCloud Code Examples](https://github.com/sulabh84/springcloud)
-* Hibernate
-* JPA
+* Hibernate / JPA
+  - [Tutorial Notes](https://github.com/sulabh84/Hibernate/wiki/Hibernate-Tutorial)
 * Spring Data
 * Reactive
   - [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
