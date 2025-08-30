@@ -24,6 +24,8 @@
 * Spring Data
 * Reactive
   - [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
+* Memory Management
+  - [Object Allocation, Garbage Collection, and Memory Leaks](https://code.likeagirl.io/java-memory-management-demystified-part-2-object-allocation-garbage-collection-and-memory-3d11d0a5613f)
 ### kotlin
 * [kotlin Udemy Notes](https://github.com/sulabh84/kotlin/wiki)
 ### Scala
