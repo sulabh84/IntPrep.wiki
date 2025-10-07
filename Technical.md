@@ -26,6 +26,8 @@
   - [RxJava Notes](https://github.com/sulabh84/BigData/wiki/RxJava)
 * Memory Management
   - [Object Allocation, Garbage Collection, and Memory Leaks](https://code.likeagirl.io/java-memory-management-demystified-part-2-object-allocation-garbage-collection-and-memory-3d11d0a5613f)
+* GC
+  - [GC](https://www.geeksforgeeks.org/java/types-of-jvm-garbage-collectors-in-java-with-implementation-details/)
 ### kotlin
 * [kotlin Udemy Notes](https://github.com/sulabh84/kotlin/wiki)
 ### Scala
