@@ -14,6 +14,7 @@
   - [Code Design-Patterns](https://github.com/sulabh84/BigData/wiki/Design-Patterns)
   - [SOLID-Design-Principles](https://github.com/sulabh84/BigData/wiki/SOLID-Design-Principles)
   - [Udemy, HLD/LLD](https://github.com/sulabh84/SystemDesign/wiki/Low-Level-Design-(LLD)-and-High-Level-Design-(HLD))
+  - [java design pattern](https://www.geeksforgeeks.org/system-design/java-design-patterns/)
 ### Java
 * Core java 8/11/17/18
 * Spring 5
